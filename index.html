@@ -1,1 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Planet Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.1/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.1/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="app" aria-label="Planet scene app">
+      <section class="scene-layer" aria-label="3D scene">
+        <div id="scene-container" role="presentation"></div>
+      </section>
 
+      <section class="ui-layer" aria-label="Planet information and controls">
+        <p class="hint" aria-live="polite">Drag to rotate • Scroll to zoom • Click planet</p>
+
+        <aside id="planet-card" class="glass hidden" aria-live="polite" aria-hidden="true">
+          <h2 id="planet-name">Planet</h2>
+          <p id="planet-fact">Click a planet to see a quick fact.</p>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
